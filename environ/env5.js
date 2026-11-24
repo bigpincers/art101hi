@@ -31,16 +31,16 @@ function changeBg(e) {
   e.preventDefault();
   switch($('#bg-type').val()) {
     case 'happy':
-      $('body').css('background-image', "url('file:///c%3A/Users/fiona/OneDrive/Documentos/GitHub/ART101/environ/images/happysnow.gif')");
+      $('body').css('background-image', "url('images/happysnow.gif')");
       break;
     case 'afraid':
-      $('body').css('background-image', "url('file:///c%3A/Users/fiona/OneDrive/Documentos/GitHub/ART101/environ/images/tealsnow.gif')");
+      $('body').css('background-image', "url('images/tealsnow.gif')");
       break;
     case 'sad':
-      $('body').css('background-image', "url('file:///c%3A/Users/fiona/OneDrive/Documentos/GitHub/ART101/environ/images/sadsnow.gif')");
+      $('body').css('background-image', "url('images/sadsnow.gif')");
       break;
      default:
-      $('body').css('background-image'), "url('file:///c%3A/Users/fiona/OneDrive/Documentos/GitHub/ART101/environ/images/redsnow.gif')";
+      $('body').css('background-image'), "url('images/redsnow.gif')";
       
   }
   

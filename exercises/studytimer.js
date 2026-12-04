@@ -14,12 +14,13 @@
   })
   .click();
 })();
+
 //beach
 (function(){
   var clickCount = 0;
   var backgroundImg = [
    'images/beachbg3.jpg',
-   'images/beachbg4.2.jpg',
+   'images/beachbg4.jpg',
    'images/beachbg5.jpg'
   ];
 
@@ -33,3 +34,40 @@
 
 //cafe
 
+//cityscape
+
+//sticky notes
+function limitTextareaLine(e) {
+    if(e.keyCode == 13 && $(this).val().split("\n").length >= $(this).attr('rows')) { 
+        return false;
+    }
+}
+
+$(function() {
+  $('textarea.limited').keydown(limitTextareaLine);
+});
+
+
+$(function blue() {
+    $( "div" ).draggable();
+});
+
+
+var x = "<div class='darkBlue'><div class='close'>x</div>sticky note <div class='lightBlue'><textarea maxlength='150' rows='14' cols='27' class='limited'></textarea></div></div>";
+    
+    
+$('#note-button').click(function () { 
+    $('#one').append(x);
+    $( ".darkBlue" ).draggable();
+    $('.close').each(function(){
+        $('.close').click(function() {
+            $(this).parent().remove();
+        });
+    });
+});
+
+$('.darkBlue').live("click", function() {
+        $(".index").removeClass("index");
+        $(this).addClass("index");
+        console.log($(this));
+});
